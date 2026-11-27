@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+Build/.venv/
+Build/_pyi_workcache/
+StreamDeck */
+*.spec
+*.log
+*.bak
+config.json
+.venv/
+.idea/
+.vscode/
