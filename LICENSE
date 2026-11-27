@@ -1,106 +1,141 @@
-4R022 StreamDeck 2.0V — Özel Kullanım Lisansı (Proprietary License)
-Telif Hakkı (c) 2026 Kaan Kross — 4R022. Tüm hakları saklıdır.
+# 4R022 StreamDeck — Kaynağı Görülebilir Lisans / Source-Available License
 
+**Sürüm / Version:** 4.0V  ·  **Telif / Copyright:** © 2026 Kaan Kross / 4R022. Tüm hakları saklıdır. / All rights reserved.
 
-TÜRKÇE
-================================================================================
+> 🔍 **Kaynak kod şeffaflık ve güven için herkese açıktır; ancak açık kaynak (open source) DEĞİLDİR.**
+> Kodu okuyabilir, inceleyebilirsin. Bunun dışında her türlü kullanım, kopyalama, değiştirme, paylaşma ve dağıtma için **kurucudan (Kaan Kross / 4R022) önceden yazılı izin alınması zorunludur.**
+>
+> 🔍 **The source code is public for transparency and trust, but it is NOT open source.**
+> You may read and inspect it. Any other use, copying, modification, sharing or distribution requires **prior written permission from the founder (Kaan Kross / 4R022).**
 
-Bu yazılım ("4R022 StreamDeck 2.0V" ya da "Yazılım"), Kaan Kross'a ait "4R022" markası
-altında geliştirilmiş, telif hakkıyla korunan özel mülk (proprietary) bir
-yazılımdır. Bu Yazılımı indirmek, kurmak ya da kullanmakla, aşağıdaki şartları
-kabul etmiş sayılırsınız.
+---
 
-1. Kullanım İzni
-   Bu Yazılımı kişisel ve ticari olmayan amaçlarla indirebilir, kurabilir ve
-   kullanabilirsiniz.
+## 🇹🇷 Türkçe
 
-2. Yasaklanan Eylemler
-   Kaan Kross / 4R022'nin önceden açık ve yazılı izni olmadan aşağıdakiler
-   kesinlikle yasaktır:
+### 1. Tanımlar
+1.1. **“Yazılım”**: 4R022 StreamDeck'in kaynak kodu, derlenmiş çalıştırılabilir dosyaları, logoları, görselleri, ikonları, yazı tipi dışındaki varlıkları, belgeleri ve ilgili tüm bileşenleri.
+1.2. **“Kurucu”**: Kaan Kross / 4R022 (Yazılımın tek hak sahibi).
+1.3. **“Kullanıcı”**: Yazılımı görüntüleyen, indiren, kuran veya kullanan gerçek ya da tüzel kişi.
+1.4. **“Marka”**: “4R022” adı, logosu, “Kızıl Zirve” görseli ve ilgili görsel kimlik.
+1.5. **“Yazılı İzin”**: Kurucunun, kendi hesabı (GitHub üzerindeki **4R022**) veya imzalı bir belge aracılığıyla verdiği açık, somut ve tarihli onay. Sessizlik, zımni kabul veya sözlü onay **izin sayılmaz.**
 
-   a) Yazılımın kaynak kodunun tamamının veya bir kısmının kopyalanması,
-      çoğaltılması, dağıtılması ya da GitHub dahil başka herhangi bir platformda
-      yeniden yayımlanması,
-   b) Yazılımın tersine mühendisliğe (reverse engineering) tabi tutulması,
-      kaynak koda dönüştürülmesi (decompile), derlenmiş halinin çözümlenmesi
-      (disassemble) ya da türev bir çalışma oluşturulması,
-   c) "4R022" markasının, adının, logosunun ya da görsel kimliğinin izinsiz
-      kullanılması, taklit edilmesi ya da başka bir ürün/marka altında
-      sunulması,
-   d) Yazılımın veya herhangi bir parçasının ticari amaçla satılması,
-      kiralanması, alt lisanslanması ya da bir ürüne/hizmete dahil edilmesi,
-   e) Yazılımın kod tabanının, mimarisinin, arayüz tasarımının ya da özgün
-      fikirlerinin izinsiz biçimde başka projelerde kullanılması.
+### 2. Kaynak Kodun Açık Olması (Şeffaflık)
+2.1. Kaynak kod; güvenilirliğin denetlenebilmesi için herkese **okunabilir** biçimde yayımlanır.
+2.2. Kullanıcı, kaynak kodu **yalnızca okuma, inceleme ve güvenlik denetimi** amacıyla görüntüleyebilir.
+2.3. Kodun görülebilir olması, hiçbir şekilde kodun açık kaynak olduğu, serbestçe kullanılabileceği veya paylaşılabileceği anlamına **gelmez.**
 
-3. Fikri Mülkiyet
-   Yazılımla ilgili tüm fikri mülkiyet hakları — kaynak kod, mimari, tasarım,
-   marka, logo ve isim dahil ancak bunlarla sınırlı olmaksızın — münhasıran
-   Kaan Kross'a aittir. Bu lisans size yalnızca Yazılımı kullanma hakkı tanır;
-   hiçbir mülkiyet ya da fikri mülkiyet hakkı devretmez.
+### 3. İzin Zorunluluğu
+3.1. Bu lisansın 2.2. maddesinde açıkça sayılanın dışındaki **her türlü eylem için Kurucudan Yazılı İzin alınması gerekir.**
+3.2. İzin; her başvuru için ayrı, konu ve kapsam belirten, geri alınabilir ve devredilemez biçimde verilir. Kurucu izin vermeyi gerekçe göstermeden reddedebilir.
+3.3. İzin verilmedikçe tüm haklar Kurucu'da saklıdır.
 
-4. Sorumluluk Reddi
-   Yazılım "OLDUĞU GİBİ" ve hiçbir açık ya da zımni garanti verilmeksizin
-   sunulur. Yazılımın kullanımından, kurulumundan ya da kullanılamamasından
-   doğabilecek doğrudan, dolaylı, arızi ya da sonuç niteliğindeki hiçbir
-   zarardan Kaan Kross / 4R022 sorumlu tutulamaz.
+### 4. Yazılı İzin Olmaksızın Yasak Olan Eylemler
+Aşağıdakiler (bunlarla sınırlı olmamak üzere) Yazılı İzin olmadan **yasaktır:**
+1. Yazılımı veya herhangi bir parçasını (kod, görsel, ikon, metin, belge) kopyalama, çoğaltma, çatallama (fork) ile yeniden yayınlama, yeniden yükleme veya başka bir yerde barındırma;
+2. Yazılımı paylaşma, dağıtma, mirror'lama, paketleme, yeniden satma, kiralama, ödünç verme veya alt lisanslama (ücretli ya da ücretsiz);
+3. Yazılımı değiştirme, uyarlama, çevirme, birleştirme, türev eser veya “mod/fork” üretme ve bunları yayma;
+4. Kodun herhangi bir bölümünü başka bir proje, ürün veya hizmette kullanma ya da ondan esinlenerek birebir benzer bir ürün üretme;
+5. Yazılımı veya Markayı ticari amaçla kullanma; ticari ürün, hizmet, reklam veya gelir getiren herhangi bir ortama dahil etme;
+6. Yazılımı, kodunu, görsellerini veya çıktılarını yapay zekâ / makine öğrenmesi modellerini eğitmek, ince ayar yapmak, değerlendirmek veya veri kümesi oluşturmak için kullanma ya da otomatik olarak kazıma (scraping);
+7. Tersine mühendislik, derlemeyi geri çevirme (decompile/disassemble) veya koruma, doğrulama, lisans mekanizmalarını aşma girişimi;
+8. Telif, marka, sahiplik veya bu lisans bildirimlerini kaldırma ya da değiştirme; Yazılımı Kurucu'ya ait değilmiş gibi sunma;
+9. Yazılımı kendi eseri, “kendi projesi” veya Kurucu'dan bağımsız bir ürün olarak yayımlama, satma ya da tanıtma;
+10. Yazılımı yasa dışı, zararlı veya üçüncü kişilerin haklarını ihlal eden amaçlarla kullanma.
 
-5. Fesih
-   Bu şartlardan herhangi birinin ihlali halinde, Yazılımı kullanma izniniz
-   otomatik ve derhal sona erer. Kaan Kross, izinsiz kullanım, kod hırsızlığı
-   ya da marka ihlali durumunda yasal yollara başvurma hakkını saklı tutar.
+### 5. Resmî Sürümlerin Kullanımı
+5.1. Kurucunun resmî GitHub hesabında (**4R022**) yayımladığı hazır sürümler, Kullanıcı tarafından **yalnızca kişisel, ticari olmayan** amaçla ve **değiştirilmeden** kendi cihazında çalıştırılabilir. Bu kullanım hakkı Yazılımın kopyalanıp başkalarına verilmesini veya yeniden dağıtılmasını **kapsamaz.**
+5.2. Bu hak, madde 4'teki yasaklara aykırı hiçbir eylemi meşrulaştırmaz.
 
-6. İletişim
-   Kullanım izni talepleri, iş birliği önerileri ya da sorularınız için proje
-   sahibine bu GitHub deposu üzerinden ulaşabilirsiniz.
+### 6. Marka ve Görsel Kimlik
+“4R022” adı, logo ve görseller Kurucu'ya aittir; Yazılı İzin olmadan kullanılamaz, taklit edilemez veya karıştırılacak biçimde kullanılamaz.
 
+### 7. Katkılar
+Kurucuya iletilen öneri, hata düzeltmesi veya kod parçası, Kurucu'ya bu içeriği Yazılımda süresiz ve ücretsiz kullanma hakkı verir; katkı sahibine herhangi bir sahiplik veya ücret hakkı doğurmaz.
 
-ENGLISH (Summary — the Turkish text above is authoritative)
-================================================================================
+### 8. Üçüncü Taraf Bileşenler
+Yazılım, kendi lisansları altında üçüncü taraf bileşenler içerir (bkz. `CREDITS.md`). Bu bileşenler kendi lisans koşullarına tabidir; bu lisans onların haklarını değiştirmez.
 
-Copyright (c) 2026 Kaan Kross — 4R022. All rights reserved.
+### 9. Garanti Reddi
+Yazılım **“OLDUĞU GİBİ”** sunulur; açık veya zımni hiçbir garanti verilmez. Genel klavye dinleme ve uygulama başlatma gibi sistem düzeyi özelliklerin kullanımı Kullanıcı'nın sorumluluğundadır.
 
-This software ("4R022 StreamDeck 2.0V" or the "Software") is proprietary, copyrighted
-software developed by Kaan Kross under the "4R022" brand. By downloading,
-installing, or using this Software, you agree to the following terms.
+### 10. Sorumluluğun Sınırlandırılması
+Yasaların izin verdiği azami ölçüde Kurucu, Yazılımın kullanımından doğan doğrudan veya dolaylı zararlardan (veri kaybı, kâr kaybı, sistem arızası vb.) sorumlu tutulamaz.
 
-1. Permitted Use
-   You may download, install, and use this Software for personal,
-   non-commercial purposes.
+### 11. Tazminat
+Kullanıcı, bu lisansı ihlalinden doğan her türlü talep, zarar ve masraftan Kurucu'yu tazmin etmeyi kabul eder.
 
-2. Prohibited Actions
-   Without prior explicit written permission from Kaan Kross / 4R022, you may
-   NOT:
+### 12. Fesih ve Hukuki Yollar
+12.1. Bu lisansın herhangi bir koşulunun ihlali halinde Kullanıcı'nın tüm hakları **otomatik olarak sona erer**; Kullanıcı Yazılımın tüm kopyalarını derhal silmelidir.
+12.2. Kurucu; ihlal halinde içerik kaldırma (DMCA ve benzeri bildirimler dahil), platformlara şikâyet ve yasal başvuru haklarını saklı tutar.
 
-   a) Copy, reproduce, redistribute, or republish the Software's source code,
-      in whole or in part, on GitHub or any other platform;
-   b) Reverse-engineer, decompile, disassemble, or create derivative works
-      based on this Software;
-   c) Use, imitate, or present the "4R022" name, brand, or logo without
-      authorization, or present it under another product/brand;
-   d) Sell, rent, sublicense, or otherwise commercially exploit the Software
-      or any part of it;
-   e) Reuse the codebase, architecture, interface design, or original ideas
-      of this Software in other projects without permission.
+### 13. Bölünebilirlik ve Bütünlük
+Bu lisansın herhangi bir hükmünün geçersiz sayılması diğer hükümlerin geçerliliğini etkilemez. Bu lisans, konusu hakkında tarafların tam anlaşmasıdır.
 
-3. Intellectual Property
-   All intellectual property rights in the Software — including but not
-   limited to source code, architecture, design, brand, logo, and name —
-   remain the exclusive property of Kaan Kross. This license grants only a
-   right to use the Software; it does not transfer any ownership or
-   intellectual property rights.
+### 14. İzin Talebi
+İzin için GitHub üzerinden **4R022** hesabıyla iletişime geç. Başvuruda neyi, ne amaçla ve ne süreyle kullanmak istediğini açıkça belirt.
 
-4. Disclaimer of Warranty
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED. IN NO EVENT SHALL KAAN KROSS / 4R022 BE LIABLE FOR ANY CLAIM,
-   DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
-   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+---
 
-5. Termination
-   Violation of any of these terms automatically and immediately terminates
-   your right to use the Software. Kaan Kross reserves the right to pursue
-   legal action in the event of unauthorized use, code theft, or brand
-   infringement.
+## 🇬🇧 English
 
-6. Contact
-   For permission requests, collaboration proposals, or questions, please
-   reach out to the project owner via this GitHub repository.
+### 1. Definitions
+1.1. **“Software”**: the source code, compiled executables, logos, images, icons, non-font assets, documentation and all related components of 4R022 StreamDeck.
+1.2. **“Founder”**: Kaan Kross / 4R022, the sole rights holder of the Software.
+1.3. **“User”**: any person or entity that views, downloads, installs or uses the Software.
+1.4. **“Brand”**: the “4R022” name, logo, the “Crimson Summit” artwork and associated visual identity.
+1.5. **“Written Permission”**: explicit, specific and dated approval given by the Founder through the official **4R022** GitHub account or a signed document. Silence, implied consent or verbal approval is **not** permission.
+
+### 2. Public Source (Transparency)
+2.1. The source code is published in **readable** form so that its trustworthiness can be audited.
+2.2. The User may view the source code **solely for reading, inspection and security review.**
+2.3. Visibility of the code does **not** make it open source or freely usable or shareable in any way.
+
+### 3. Permission Required
+3.1. **Every action other than what Section 2.2 expressly allows requires Written Permission from the Founder.**
+3.2. Permission is granted per request, limited to the stated subject and scope, revocable and non-transferable. The Founder may refuse without giving reasons.
+3.3. Unless permission is granted, all rights are reserved by the Founder.
+
+### 4. Actions Forbidden Without Written Permission
+The following (without limitation) are **forbidden** without Written Permission:
+1. copying, reproducing, forking-and-republishing, re-uploading or hosting the Software or any part of it (code, images, icons, text, documentation) elsewhere;
+2. sharing, distributing, mirroring, packaging, reselling, renting, lending or sublicensing the Software, paid or free;
+3. modifying, adapting, translating, merging, creating derivative works or “mods/forks” and distributing them;
+4. using any portion of the code in another project, product or service, or producing a near-identical product based on it;
+5. using the Software or Brand commercially, or including them in any commercial product, service, advertisement or revenue-generating context;
+6. using or scraping the Software, its code, images or outputs to train, fine-tune, evaluate or build datasets for AI / machine-learning models;
+7. reverse engineering, decompiling, disassembling, or circumventing any protection, verification or licensing mechanism;
+8. removing or altering copyright, trademark, ownership or license notices; presenting the Software as not belonging to the Founder;
+9. publishing, selling or promoting the Software as your own work or as a product independent of the Founder;
+10. using the Software for unlawful or harmful purposes or in violation of third-party rights.
+
+### 5. Official Releases
+5.1. Prebuilt releases published on the Founder's official GitHub account (**4R022**) may be run by the User **unmodified** and **only for personal, non-commercial purposes** on their own devices. This right does **not** include copying the Software for others or redistributing it.
+5.2. This right does not legitimize any act forbidden by Section 4.
+
+### 6. Brand and Visual Identity
+The “4R022” name, logo and imagery belong to the Founder and may not be used, imitated or used in a confusing manner without Written Permission.
+
+### 7. Contributions
+Any suggestion, fix or code submitted to the Founder grants the Founder a perpetual, royalty-free right to use it in the Software and gives the contributor no ownership or payment rights.
+
+### 8. Third-Party Components
+The Software contains third-party components under their own licenses (see `CREDITS.md`). They remain subject to their own terms; this license does not alter their rights.
+
+### 9. Disclaimer of Warranty
+The Software is provided **“AS IS”** without warranty of any kind. Use of system-level features such as global key listening and launching applications is at the User's own risk.
+
+### 10. Limitation of Liability
+To the maximum extent permitted by law, the Founder is not liable for any direct or indirect damages (data loss, lost profits, system failure, etc.).
+
+### 11. Indemnification
+The User agrees to indemnify the Founder against any claims, damages and costs arising from a breach of this license.
+
+### 12. Termination and Remedies
+12.1. Any breach **automatically terminates** all of the User's rights; the User must immediately delete all copies of the Software.
+12.2. The Founder reserves the right to takedown notices (including DMCA and similar), platform reports and legal action.
+
+### 13. Severability and Entire Agreement
+If any provision is held invalid, the remaining provisions remain in force. This license is the entire agreement regarding its subject matter.
+
+### 14. Requesting Permission
+Contact the **4R022** account on GitHub. State clearly what you want to use, for what purpose and for how long.
